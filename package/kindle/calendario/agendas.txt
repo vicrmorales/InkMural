@@ -1,0 +1,10 @@
+# Calendário da Casa · Family Calendar · Calendario Familiar · 家庭日历
+# Instruções: LEIA-ME.md · Instructions: README.md · Instrucciones: LEEME.md · 说明：README-ZH.md
+#
+# Uma linha por pessoa · One line per person · Una línea por persona · 每人一行：
+# Victor = victor@gmail.com
+
+idioma = pt
+fuso = America/Sao_Paulo
+intervalo = 30
+luz = 0
